@@ -19,7 +19,10 @@ export type PortfolioCategory =
   | "manutencao_preventiva"
   | "reparacao_avarias"
   | "quadros_electricos"
-  | "iluminacao";
+  | "iluminacao"
+  | "paineis_solares"
+  | "videovigilancia"
+  | "eventos";
 
 export interface ServiceRequest {
   id: string;
@@ -61,6 +64,9 @@ export const PORTFOLIO_CATEGORY_LABELS: Record<PortfolioCategory, string> = {
   reparacao_avarias: "Reparação / Avarias",
   quadros_electricos: "Quadros Elétricos",
   iluminacao: "Iluminação",
+  paineis_solares: "Painéis Solares",
+  videovigilancia: "Videovigilância",
+  eventos: "Eventos",
 };
 
 export const ISLANDS_CV = [

@@ -299,7 +299,7 @@ export default function ContactoPage() {
                     </div>
                     <div>
                       <p className="text-xs text-gray-400">Morada</p>
-                      <p className="font-semibold text-navy text-sm">Praia, Santiago<br />Cabo Verde</p>
+                      <p className="font-semibold text-navy text-sm">São Vicente<br />Cabo Verde</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">

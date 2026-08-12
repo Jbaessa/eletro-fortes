@@ -10,13 +10,30 @@ import {
   CheckCircle2,
   Clock,
   Shield,
+  Sun,
+  Camera,
+  PartyPopper,
 } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Serviços | Eletro Fortes — Electricistas em Cabo Verde",
+  title: "Serviços Elétricos em Cabo Verde",
   description:
-    "Instalação elétrica residencial e comercial, manutenção preventiva, reparação de avarias e quadros elétricos em Cabo Verde.",
+    "Instalação elétrica residencial e comercial, manutenção preventiva, reparação de avarias, quadros elétricos, painéis solares, videovigilância CCTV e iluminação para eventos em Cabo Verde.",
+  alternates: { canonical: "https://eletrofortes.cv/servicos" },
+  openGraph: {
+    title: "Serviços Elétricos em Cabo Verde | Eletro Fortes",
+    description:
+      "Gama completa de serviços elétricos: instalação, manutenção, urgências, solar, CCTV e eventos. Equipa certificada em todo o arquipélago.",
+    url: "https://eletrofortes.cv/servicos",
+    images: [{ url: "/og-image.png", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Serviços Elétricos em Cabo Verde | Eletro Fortes",
+    description: "Instalação, manutenção, solar, CCTV e eventos. Peça orçamento grátis.",
+    images: ["/og-image.png"],
+  },
 };
 
 const SERVICES = [
@@ -33,7 +50,7 @@ const SERVICES = [
       "Certificação da instalação",
     ],
     badge: "Residencial",
-    color: "bg-blue-50 text-blue-700",
+    badgeColor: "bg-blue-50 text-blue-700",
   },
   {
     icon: Building2,
@@ -48,7 +65,7 @@ const SERVICES = [
       "Inspeção e certificação final",
     ],
     badge: "Comercial",
-    color: "bg-purple-50 text-purple-700",
+    badgeColor: "bg-purple-50 text-purple-700",
   },
   {
     icon: Wrench,
@@ -63,7 +80,7 @@ const SERVICES = [
       "Recomendações de melhorias",
     ],
     badge: "Manutenção",
-    color: "bg-green-50 text-green-700",
+    badgeColor: "bg-green-50 text-green-700",
   },
   {
     icon: AlertTriangle,
@@ -78,7 +95,7 @@ const SERVICES = [
       "Disponibilidade para urgências",
     ],
     badge: "Urgência",
-    color: "bg-red-50 text-red-700",
+    badgeColor: "bg-red-50 text-red-700",
   },
   {
     icon: LayoutGrid,
@@ -93,7 +110,7 @@ const SERVICES = [
       "Documentação técnica",
     ],
     badge: "Quadros",
-    color: "bg-yellow-50 text-yellow-700",
+    badgeColor: "bg-yellow-50 text-yellow-700",
   },
   {
     icon: Lightbulb,
@@ -105,10 +122,55 @@ const SERVICES = [
       "Fornecimento e instalação de luminárias LED",
       "Sistemas de controlo e dimmer",
       "Iluminação de emergência",
-      "Calculo de economia energética",
+      "Cálculo de economia energética",
     ],
     badge: "LED",
-    color: "bg-orange/10 text-orange-dark",
+    badgeColor: "bg-orange/10 text-orange-dark",
+  },
+  {
+    icon: Sun,
+    title: "Painéis Solares",
+    desc: "Instalação completa de sistemas fotovoltaicos para produção de energia limpa em habitações e empresas. Reduza a sua fatura de eletricidade e contribua para um futuro mais sustentável.",
+    includes: [
+      "Estudo de viabilidade e dimensionamento do sistema",
+      "Fornecimento e instalação de painéis solares",
+      "Inversores e baterias de armazenamento",
+      "Ligação à rede elétrica (net metering)",
+      "Monitorização de produção via app",
+      "Manutenção e garantia do sistema",
+    ],
+    badge: "Solar",
+    badgeColor: "bg-yellow-50 text-yellow-700",
+  },
+  {
+    icon: Camera,
+    title: "Videovigilância CCTV",
+    desc: "Montagem profissional de sistemas de câmaras de segurança para residências, escritórios e espaços comerciais. Monitorização em tempo real e acesso remoto via smartphone.",
+    includes: [
+      "Câmaras IP e analógicas de alta definição",
+      "Instalação de DVR/NVR e discos de armazenamento",
+      "Câmaras interiores e exteriores (IP66/IP67)",
+      "Acesso remoto via aplicação móvel",
+      "Cabagem estruturada e passagem de calhas",
+      "Configuração de alertas e deteção de movimento",
+    ],
+    badge: "CCTV",
+    badgeColor: "bg-slate-50 text-slate-700",
+  },
+  {
+    icon: PartyPopper,
+    title: "Iluminação para Eventos",
+    desc: "Aluguer, instalação e operação de equipamentos de iluminação profissional para festas, eventos corporativos, concertos e celebrações. Criamos atmosferas únicas com efeitos psicodélicos e luz dinâmica.",
+    includes: [
+      "Robôs de luzes moving head (beam, spot e wash)",
+      "Strobes, lasers e efeitos psicodélicos",
+      "Par LED RGBW e barras de cor",
+      "Controlador DMX e programação de cenas",
+      "Montagem e desmontagem no local do evento",
+      "Operador técnico de luz (opcional)",
+    ],
+    badge: "Eventos",
+    badgeColor: "bg-pink-50 text-pink-700",
   },
 ];
 
@@ -125,54 +187,67 @@ export default function ServicosPage() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-navy py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative bg-gradient-to-br from-navy to-navy-dark py-16 overflow-hidden">
+        <div
+          className="absolute inset-0 opacity-[0.06]"
+          style={{
+            backgroundImage: "radial-gradient(rgba(255,255,255,0.9) 1px, transparent 1px)",
+            backgroundSize: "24px 24px",
+          }}
+        />
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <p className="text-orange font-semibold text-sm uppercase tracking-widest mb-3">Os nossos serviços</p>
+            <p className="text-orange font-semibold text-sm uppercase tracking-widest mb-3">
+              Os nossos serviços
+            </p>
             <h1 className="text-4xl font-black text-white mb-4">
               Serviços Elétricos Completos para Cabo Verde
             </h1>
             <p className="text-white/70 text-lg leading-relaxed">
-              Da instalação à manutenção, oferecemos uma solução completa para todas as suas necessidades elétricas. Qualidade certificada, segurança garantida.
+              Da instalação à manutenção, oferecemos uma solução completa para todas as
+              suas necessidades elétricas. Qualidade certificada, segurança garantida.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Destaques rápidos */}
+      {/* Trust strip */}
       <section className="bg-white border-b border-gray-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
             {[
               { icon: Shield, label: "Trabalho certificado" },
               { icon: Clock, label: "Resposta em 24h" },
               { icon: CheckCircle2, label: "Garantia nos trabalhos" },
               { icon: AlertTriangle, label: "Urgências atendidas" },
             ].map((item) => (
-              <div key={item.label} className="flex items-center gap-3">
+              <div key={item.label} className="flex items-center gap-2.5">
                 <item.icon className="w-5 h-5 text-orange shrink-0" />
-                <span className="text-sm font-medium text-gray-700">{item.label}</span>
+                <span className="text-sm font-semibold text-gray-700">{item.label}</span>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Lista de serviços */}
+      {/* Serviços */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 gap-6">
             {SERVICES.map((srv) => (
-              <div key={srv.title} className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+              <div
+                key={srv.title}
+                className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 hover:border-orange/20 hover:shadow-md transition-all duration-200"
+              >
                 <div className="flex items-start justify-between mb-4">
-                  <div className="w-12 h-12 bg-navy rounded-xl flex items-center justify-center">
+                  <div className="w-12 h-12 bg-navy rounded-xl flex items-center justify-center shrink-0">
                     <srv.icon className="w-6 h-6 text-white" />
                   </div>
-                  <span className={`text-xs font-bold px-3 py-1 rounded-full ${srv.color}`}>
+                  <span className={`text-xs font-bold px-3 py-1 rounded-full ${srv.badgeColor}`}>
                     {srv.badge}
                   </span>
                 </div>
-                <h2 className="text-xl font-black text-navy mb-3">{srv.title}</h2>
+                <h2 className="text-xl font-bold text-navy mb-3">{srv.title}</h2>
                 <p className="text-gray-500 text-sm leading-relaxed mb-5">{srv.desc}</p>
                 <ul className="space-y-2">
                   {srv.includes.map((item) => (
@@ -192,8 +267,11 @@ export default function ServicosPage() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
+            <p className="text-orange font-semibold text-sm uppercase tracking-widest mb-2">
+              Processo
+            </p>
             <h2 className="text-3xl font-black text-navy mb-3">Como Trabalhamos</h2>
-            <p className="text-gray-500 max-w-xl mx-auto">
+            <p className="text-gray-500 max-w-xl mx-auto leading-relaxed">
               Um processo simples e transparente do pedido ao trabalho concluído.
             </p>
           </div>
@@ -204,8 +282,8 @@ export default function ServicosPage() {
                   {p.step}
                 </div>
                 <div>
-                  <h3 className="font-bold text-navy mb-1">{p.title}</h3>
-                  <p className="text-gray-500 text-sm">{p.desc}</p>
+                  <h3 className="font-bold text-navy mb-1 text-[15px]">{p.title}</h3>
+                  <p className="text-gray-500 text-sm leading-snug">{p.desc}</p>
                 </div>
               </div>
             ))}
@@ -214,13 +292,24 @@ export default function ServicosPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-navy py-16">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-black text-white mb-4">Precisa de um serviço elétrico?</h2>
-          <p className="text-white/70 mb-8">Peça um orçamento gratuito e sem compromisso.</p>
+      <section className="relative bg-gradient-to-br from-navy to-navy-dark py-16 overflow-hidden">
+        <div
+          className="absolute inset-0 opacity-[0.06]"
+          style={{
+            backgroundImage: "radial-gradient(rgba(255,255,255,0.9) 1px, transparent 1px)",
+            backgroundSize: "24px 24px",
+          }}
+        />
+        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl font-black text-white mb-4">
+            Precisa de um serviço elétrico?
+          </h2>
+          <p className="text-white/65 mb-8 leading-relaxed">
+            Peça um orçamento gratuito e sem compromisso.
+          </p>
           <Link
             href="/contacto"
-            className="inline-flex items-center gap-2 bg-orange hover:bg-orange-dark text-white font-bold px-8 py-4 rounded-xl transition-colors"
+            className="inline-flex items-center gap-2 bg-orange hover:bg-orange-dark text-white font-bold px-8 py-4 rounded-xl transition-colors duration-150 shadow-lg shadow-orange/20"
           >
             Pedir Orçamento
             <ArrowRight className="w-4 h-4" />

@@ -16,16 +16,22 @@ const ALL_CATEGORIES: { value: "all" | PortfolioCategory; label: string }[] = [
   { value: "reparacao_avarias", label: "Reparação / Avarias" },
   { value: "quadros_electricos", label: "Quadros Elétricos" },
   { value: "iluminacao", label: "Iluminação" },
+  { value: "paineis_solares", label: "Painéis Solares" },
+  { value: "videovigilancia", label: "Videovigilância" },
+  { value: "eventos", label: "Eventos" },
 ];
 
 // Fallback data for when Supabase is not configured
 const FALLBACK_ITEMS: PortfolioItem[] = [
-  { id: "1", created_at: "", titulo: "Instalação elétrica completa", categoria: "instalacao_residencial", localizacao: "Praia, Santiago", descricao: "Instalação completa numa vivenda unifamiliar com quadro elétrico novo.", imagem_url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800", ordem: 1 },
+  { id: "1", created_at: "", titulo: "Instalação elétrica completa", categoria: "instalacao_residencial", localizacao: "São Vicente", descricao: "Instalação completa numa vivenda unifamiliar com quadro elétrico novo.", imagem_url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800", ordem: 1 },
   { id: "2", created_at: "", titulo: "Quadro elétrico industrial", categoria: "quadros_electricos", localizacao: "Mindelo, São Vicente", descricao: "Substituição e modernização de quadro elétrico industrial.", imagem_url: "https://images.unsplash.com/photo-1621905251189-08b45249f16c?w=800", ordem: 2 },
   { id: "3", created_at: "", titulo: "Iluminação comercial LED", categoria: "iluminacao", localizacao: "Sal", descricao: "Projeto de iluminação LED para espaço comercial com poupança energética de 60%.", imagem_url: "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?w=800", ordem: 3 },
-  { id: "4", created_at: "", titulo: "Manutenção preventiva", categoria: "manutencao_preventiva", localizacao: "Praia, Santiago", descricao: "Revisão e manutenção do sistema elétrico de escritório.", imagem_url: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800", ordem: 4 },
-  { id: "5", created_at: "", titulo: "Instalação comercial", categoria: "instalacao_comercial", localizacao: "Praia, Santiago", descricao: "Instalação elétrica completa de estabelecimento comercial.", imagem_url: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800", ordem: 5 },
+  { id: "4", created_at: "", titulo: "Manutenção preventiva", categoria: "manutencao_preventiva", localizacao: "São Vicente", descricao: "Revisão e manutenção do sistema elétrico de escritório.", imagem_url: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800", ordem: 4 },
+  { id: "5", created_at: "", titulo: "Instalação comercial", categoria: "instalacao_comercial", localizacao: "São Vicente", descricao: "Instalação elétrica completa de estabelecimento comercial.", imagem_url: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800", ordem: 5 },
   { id: "6", created_at: "", titulo: "Reparação urgente", categoria: "reparacao_avarias", localizacao: "Mindelo, São Vicente", descricao: "Diagnóstico e reparação de avaria no sistema de distribuição.", imagem_url: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800", ordem: 6 },
+  { id: "7", created_at: "", titulo: "Sistema fotovoltaico residencial", categoria: "paineis_solares", localizacao: "Santiago", descricao: "Instalação de sistema solar de 5kWp com bateria de armazenamento, redução de 80% na fatura.", imagem_url: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800", ordem: 7 },
+  { id: "8", created_at: "", titulo: "Câmaras de videovigilância", categoria: "videovigilancia", localizacao: "Sal", descricao: "Sistema CCTV com 12 câmaras HD, gravação 24h e acesso remoto via smartphone.", imagem_url: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=800", ordem: 8 },
+  { id: "9", created_at: "", titulo: "Iluminação para festival", categoria: "eventos", localizacao: "Mindelo, São Vicente", descricao: "Montagem completa de robôs moving head, lasers e efeitos psicodélicos para festival de música.", imagem_url: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800", ordem: 9 },
 ];
 
 export default function PortfolioPage() {

@@ -1,8 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
 :root {
   --background: #ffffff;
@@ -11,10 +11,23 @@
   --orange: #F7941E;
 }
 
-body {
-  color: #1a1a1a;
-  background: #ffffff;
-  font-family: 'Inter', system-ui, sans-serif;
+@layer base {
+  body {
+    color: #1a1a1a;
+    background: #ffffff;
+    font-family: 'Open Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', system-ui, sans-serif;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #F7941E;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
 }
 
 @layer utilities {

@@ -4,9 +4,23 @@ import { CheckCircle2, Users, MapPin, Award, ArrowRight, Zap } from "lucide-reac
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sobre Nós | Eletro Fortes — Electricistas em Cabo Verde",
+  title: "Sobre Nós — Empresa de Electricistas em Cabo Verde",
   description:
-    "Conheça a Eletro Fortes, Lda. Empresa de serviços elétricos com mais de 10 anos de experiência em Cabo Verde.",
+    "Conheça a Eletro Fortes, Lda. Mais de 10 anos de experiência em instalações elétricas certificadas em todo o arquipélago de Cabo Verde.",
+  alternates: { canonical: "https://eletrofortes.cv/sobre" },
+  openGraph: {
+    title: "Sobre a Eletro Fortes — Electricistas Certificados em Cabo Verde",
+    description:
+      "10+ anos de experiência, equipa certificada e presença em todas as ilhas de Cabo Verde.",
+    url: "https://eletrofortes.cv/sobre",
+    images: [{ url: "/og-image.png", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sobre a Eletro Fortes | Electricistas em Cabo Verde",
+    description: "10+ anos a servir residências e empresas em todo o arquipélago.",
+    images: ["/og-image.png"],
+  },
 };
 
 const VALUES = [
@@ -59,7 +73,7 @@ export default function SobrePage() {
               <h2 className="text-3xl font-black text-navy mb-6">A nossa história</h2>
               <div className="space-y-4 text-gray-600 leading-relaxed">
                 <p>
-                  A Eletro Fortes, Lda. nasceu da paixão pela eletricidade e do desejo de oferecer serviços de qualidade em Cabo Verde. Fundada em Praia, Santiago, a empresa cresceu rapidamente graças à confiança dos nossos clientes e à dedicação da nossa equipa.
+                  A Eletro Fortes, Lda. nasceu da paixão pela eletricidade e do desejo de oferecer serviços de qualidade em Cabo Verde. Fundada em São Vicente, a empresa cresceu rapidamente graças à confiança dos nossos clientes e à dedicação da nossa equipa.
                 </p>
                 <p>
                   Ao longo dos anos, expandimos a nossa presença para todas as ilhas do arquipélago, tornando-nos uma referência nacional em serviços elétricos. Cada projeto, grande ou pequeno, é tratado com o mesmo rigor e profissionalismo.
@@ -154,7 +168,7 @@ export default function SobrePage() {
             <div>
               <h2 className="text-3xl font-black text-navy mb-6">Zona de cobertura</h2>
               <p className="text-gray-600 leading-relaxed mb-6">
-                Prestamos serviços em todas as ilhas de Cabo Verde. Para as ilhas fora de Santiago, pode existir um custo adicional de deslocação.
+                Prestamos serviços em todas as ilhas de Cabo Verde. Para as ilhas fora de São Vicente, pode existir um custo adicional de deslocação.
               </p>
               <div className="bg-gray-50 rounded-2xl p-6">
                 <div className="flex items-center gap-2 mb-4">
@@ -166,7 +180,7 @@ export default function SobrePage() {
                     <div
                       key={island}
                       className={`text-xs font-medium px-3 py-2 rounded-lg text-center ${
-                        island === "Santiago"
+                        island === "São Vicente"
                           ? "bg-navy text-white"
                           : "bg-white text-gray-600 border border-gray-200"
                       }`}
@@ -176,7 +190,7 @@ export default function SobrePage() {
                   ))}
                 </div>
                 <p className="text-xs text-gray-400 mt-3">
-                  * Sede em Santiago. Serviços noutras ilhas mediante agendamento prévio.
+                  * Sede em São Vicente. Serviços noutras ilhas mediante agendamento prévio.
                 </p>
               </div>
 
