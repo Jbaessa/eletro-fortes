@@ -31,7 +31,7 @@ export default function ContactoPage() {
   const [errorMsg, setErrorMsg] = useState("");
   const [ref, setRef] = useState("");
 
-  const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2389XXXXXXX";
+  const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2389931331";
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>

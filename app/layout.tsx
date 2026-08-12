@@ -71,7 +71,7 @@ const jsonLd = {
   logo: `${SITE_URL}/logoef.png`,
   image: `${SITE_URL}/fotoeletro.png`,
   description: DEFAULT_DESCRIPTION,
-  telephone: "+238-9XX-XXXX",
+  telephone: "+238-993-1331",
   email: "geral@eletrofortes.cv",
   address: {
     "@type": "PostalAddress",
