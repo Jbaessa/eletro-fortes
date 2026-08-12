@@ -41,6 +41,11 @@ export default function PortfolioPage() {
 
   useEffect(() => {
     const fetchItems = async () => {
+      if (!supabase) {
+        setItems(FALLBACK_ITEMS);
+        setLoading(false);
+        return;
+      }
       try {
         const { data, error } = await supabase
           .from("portfolio_items")
