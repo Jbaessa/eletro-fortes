@@ -116,7 +116,7 @@ const TESTIMONIALS = [
 ];
 
 export default function HomePage() {
-  const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2389XXXXXXX";
+  const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2389931331";
 
   return (
     <>

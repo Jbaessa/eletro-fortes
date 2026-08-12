@@ -77,7 +77,7 @@ export default function Header() {
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="tel:+2389XXXXXXX"
+              href="tel:+2389931331"
               className="flex items-center gap-1.5 text-navy text-sm font-semibold hover:text-orange transition-colors duration-150"
             >
               <Phone className="w-4 h-4" />
@@ -126,7 +126,7 @@ export default function Header() {
             })}
             <div className="mt-3 pt-3 border-t border-gray-100 flex flex-col gap-2">
               <a
-                href="tel:+2389XXXXXXX"
+                href="tel:+2389931331"
                 onClick={() => setMenuOpen(false)}
                 className="flex items-center justify-center gap-2 border-2 border-navy/20 text-navy font-bold text-sm px-5 py-3 rounded-lg transition-colors duration-150 hover:bg-navy/5"
               >

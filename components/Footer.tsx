@@ -4,7 +4,7 @@ import { Phone, Mail, MapPin, Clock } from "lucide-react";
 
 export default function Footer() {
   const year = new Date().getFullYear();
-  const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2389XXXXXXX";
+  const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2389931331";
 
   return (
     <footer className="bg-navy text-white">
