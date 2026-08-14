@@ -30,8 +30,8 @@ const FALLBACK_ITEMS: PortfolioItem[] = [
   { id: "5", created_at: "", titulo: "Instalação comercial", categoria: "instalacao_comercial", localizacao: "São Vicente", descricao: "Instalação elétrica completa de estabelecimento comercial.", imagem_url: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800", ordem: 5 },
   { id: "6", created_at: "", titulo: "Reparação urgente", categoria: "reparacao_avarias", localizacao: "Mindelo, São Vicente", descricao: "Diagnóstico e reparação de avaria no sistema de distribuição.", imagem_url: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800", ordem: 6 },
   { id: "7", created_at: "", titulo: "Sistema fotovoltaico residencial", categoria: "paineis_solares", localizacao: "Santiago", descricao: "Instalação de sistema solar de 5kWp com bateria de armazenamento, redução de 80% na fatura.", imagem_url: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800", ordem: 7 },
-  { id: "8", created_at: "", titulo: "Câmaras de videovigilância", categoria: "videovigilancia", localizacao: "Sal", descricao: "Sistema CCTV com 12 câmaras HD, gravação 24h e acesso remoto via smartphone.", imagem_url: "/port2.jpg", ordem: 8 },
-  { id: "9", created_at: "", titulo: "Iluminação para festival", categoria: "eventos", localizacao: "Mindelo, São Vicente", descricao: "Montagem completa de robôs moving head, lasers e efeitos psicodélicos para festival de música.", imagem_url: "/port3.png", ordem: 9 },
+  { id: "8", created_at: "", titulo: "Câmaras de videovigilância", categoria: "videovigilancia", localizacao: "Sal", descricao: "Sistema CCTV com 12 câmaras HD, gravação 24h e acesso remoto via smartphone.", imagem_url: "/port3.png", ordem: 8 },
+  { id: "9", created_at: "", titulo: "Iluminação para festival", categoria: "eventos", localizacao: "Mindelo, São Vicente", descricao: "Montagem completa de robôs moving head, lasers e efeitos psicodélicos para festival de música.", imagem_url: "/port2.jpg", ordem: 9 },
 ];
 
 export default function PortfolioPage() {
