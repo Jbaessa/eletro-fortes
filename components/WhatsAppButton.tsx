@@ -2,7 +2,7 @@
 
 export default function WhatsAppButton() {
   const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "2389931331";
-  const msg = encodeURIComponent("Olá! Gostaria de solicitar um serviço da Eletro Fortes.");
+  const msg = encodeURIComponent("Olá! Gostaria de solicitar um serviço da Electro Fortes.");
 
   return (
     <a

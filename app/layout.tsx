@@ -5,15 +5,15 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 const SITE_URL = "https://eletrofortes.cv";
-const SITE_NAME = "Eletro Fortes";
+const SITE_NAME = "Electro Fortes";
 const DEFAULT_DESCRIPTION =
   "Electricistas certificados em Cabo Verde. Instalação, manutenção, reparação elétrica, painéis solares, videovigilância CCTV e iluminação para eventos em todo o arquipélago.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Eletro Fortes — Electricistas Certificados em Cabo Verde",
-    template: "%s | Eletro Fortes",
+    default: "Electro Fortes — Electricistas Certificados em Cabo Verde",
+    template: "%s | Electro Fortes",
   },
   description: DEFAULT_DESCRIPTION,
   keywords: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "videovigilância CCTV Cabo Verde",
     "iluminação eventos Cabo Verde",
     "quadros elétricos",
-    "Eletro Fortes",
+    "Electro Fortes",
     "electricista São Vicente",
     "electricista Santiago",
     "electricista Sal",
@@ -44,20 +44,20 @@ export const metadata: Metadata = {
     locale: "pt_PT",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "Eletro Fortes — Electricistas Certificados em Cabo Verde",
+    title: "Electro Fortes — Electricistas Certificados em Cabo Verde",
     description: DEFAULT_DESCRIPTION,
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Eletro Fortes — Soluções Elétricas em Cabo Verde",
+        alt: "Electro Fortes — Soluções Elétricas em Cabo Verde",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Eletro Fortes — Electricistas Certificados em Cabo Verde",
+    title: "Electro Fortes — Electricistas Certificados em Cabo Verde",
     description: DEFAULT_DESCRIPTION,
     images: ["/og-image.png"],
   },

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "Instalação elétrica residencial e comercial, manutenção preventiva, reparação de avarias, quadros elétricos, painéis solares, videovigilância CCTV e iluminação para eventos em Cabo Verde.",
   alternates: { canonical: "https://eletrofortes.cv/servicos" },
   openGraph: {
-    title: "Serviços Elétricos em Cabo Verde | Eletro Fortes",
+    title: "Serviços Elétricos em Cabo Verde | Electro Fortes",
     description:
       "Gama completa de serviços elétricos: instalação, manutenção, urgências, solar, CCTV e eventos. Equipa certificada em todo o arquipélago.",
     url: "https://eletrofortes.cv/servicos",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Serviços Elétricos em Cabo Verde | Eletro Fortes",
+    title: "Serviços Elétricos em Cabo Verde | Electro Fortes",
     description: "Instalação, manutenção, solar, CCTV e eventos. Peça orçamento grátis.",
     images: ["/og-image.png"],
   },

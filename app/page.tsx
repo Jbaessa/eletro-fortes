@@ -98,7 +98,7 @@ const TESTIMONIALS = [
   {
     name: "Carlos Mendes",
     role: "Proprietário de habitação, São Vicente",
-    text: "A equipa da Eletro Fortes fez a instalação completa da minha casa em dois dias. Trabalho impecável e preço justo.",
+    text: "A equipa da Electro Fortes fez a instalação completa da minha casa em dois dias. Trabalho impecável e preço justo.",
     stars: 5,
   },
   {
@@ -110,7 +110,7 @@ const TESTIMONIALS = [
   {
     name: "João Tavares",
     role: "Director de empresa, São Vicente",
-    text: "Fazemos a manutenção anual com a Eletro Fortes há 5 anos. Profissionais e de total confiança.",
+    text: "Fazemos a manutenção anual com a Electro Fortes há 5 anos. Profissionais e de total confiança.",
     stars: 5,
   },
 ];
@@ -153,7 +153,7 @@ export default function HomePage() {
               </h1>
 
               <p className="text-white/70 text-lg leading-relaxed mb-8">
-                A Eletro Fortes oferece serviços de instalação, manutenção e
+                A Electro Fortes oferece serviços de instalação, manutenção e
                 reparação elétrica com rapidez, segurança e qualidade certificada
                 em todo o arquipélago de Cabo Verde.
               </p>
@@ -195,7 +195,7 @@ export default function HomePage() {
               <div className="relative w-full h-96 rounded-2xl overflow-hidden shadow-2xl ring-1 ring-white/10">
                 <Image
                   src="/fotoeletro.png"
-                  alt="Electricista Eletro Fortes a trabalhar"
+                  alt="Electricista Electro Fortes a trabalhar"
                   fill
                   className="object-cover object-center"
                   priority
@@ -275,7 +275,7 @@ export default function HomePage() {
                 Por que nos escolher
               </p>
               <h2 className="text-3xl font-black text-navy mb-4">
-                Porquê escolher a Eletro Fortes?
+                Porquê escolher a Electro Fortes?
               </h2>
               <p className="text-gray-500 mb-8 leading-relaxed">
                 Com mais de 10 anos de experiência em Cabo Verde, somos a referência

@@ -318,7 +318,7 @@ export default function ContactoPage() {
 
               {/* WhatsApp */}
               <a
-                href={`https://wa.me/${whatsapp}?text=${encodeURIComponent("Olá! Gostaria de solicitar um serviço da Eletro Fortes.")}`}
+                href={`https://wa.me/${whatsapp}?text=${encodeURIComponent("Olá! Gostaria de solicitar um serviço da Electro Fortes.")}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 bg-[#25D366] hover:bg-[#1ebe5a] text-white rounded-2xl p-5 transition-colors"

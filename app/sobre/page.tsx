@@ -6,10 +6,10 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Sobre Nós — Empresa de Electricistas em Cabo Verde",
   description:
-    "Conheça a Eletro Fortes, Lda. Mais de 10 anos de experiência em instalações elétricas certificadas em todo o arquipélago de Cabo Verde.",
+    "Conheça a Electro Fortes, Lda. Mais de 10 anos de experiência em instalações elétricas certificadas em todo o arquipélago de Cabo Verde.",
   alternates: { canonical: "https://eletrofortes.cv/sobre" },
   openGraph: {
-    title: "Sobre a Eletro Fortes — Electricistas Certificados em Cabo Verde",
+    title: "Sobre a Electro Fortes — Electricistas Certificados em Cabo Verde",
     description:
       "10+ anos de experiência, equipa certificada e presença em todas as ilhas de Cabo Verde.",
     url: "https://eletrofortes.cv/sobre",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sobre a Eletro Fortes | Electricistas em Cabo Verde",
+    title: "Sobre a Electro Fortes | Electricistas em Cabo Verde",
     description: "10+ anos a servir residências e empresas em todo o arquipélago.",
     images: ["/og-image.png"],
   },
@@ -73,7 +73,7 @@ export default function SobrePage() {
               <h2 className="text-3xl font-black text-navy mb-6">A nossa história</h2>
               <div className="space-y-4 text-gray-600 leading-relaxed">
                 <p>
-                  A Eletro Fortes, Lda. nasceu da paixão pela eletricidade e do desejo de oferecer serviços de qualidade em Cabo Verde. Fundada em São Vicente, a empresa cresceu rapidamente graças à confiança dos nossos clientes e à dedicação da nossa equipa.
+                  A Electro Fortes, Lda. nasceu da paixão pela eletricidade e do desejo de oferecer serviços de qualidade em Cabo Verde. Fundada em São Vicente, a empresa cresceu rapidamente graças à confiança dos nossos clientes e à dedicação da nossa equipa.
                 </p>
                 <p>
                   Ao longo dos anos, expandimos a nossa presença para todas as ilhas do arquipélago, tornando-nos uma referência nacional em serviços elétricos. Cada projeto, grande ou pequeno, é tratado com o mesmo rigor e profissionalismo.
@@ -101,7 +101,7 @@ export default function SobrePage() {
               <div className="relative h-80 rounded-2xl overflow-hidden shadow-xl">
                 <Image
                   src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800"
-                  alt="Equipa Eletro Fortes a trabalhar"
+                  alt="Equipa Electro Fortes a trabalhar"
                   fill
                   className="object-cover"
                 />
@@ -146,7 +146,7 @@ export default function SobrePage() {
             <div>
               <h2 className="text-3xl font-black text-navy mb-6">A nossa equipa</h2>
               <p className="text-gray-600 leading-relaxed mb-6">
-                A Eletro Fortes conta com uma equipa de técnicos especializados, continuamente formados nas mais recentes técnicas e normas do setor elétrico.
+                A Electro Fortes conta com uma equipa de técnicos especializados, continuamente formados nas mais recentes técnicas e normas do setor elétrico.
               </p>
               <ul className="space-y-3">
                 {[
@@ -199,7 +199,7 @@ export default function SobrePage() {
                 <div>
                   <p className="font-bold text-navy">Empresa certificada</p>
                   <p className="text-gray-500 text-sm mt-1">
-                    Eletro Fortes, Lda. · NISS/NIF: XXXXXXXXX · Registada em Cabo Verde
+                    Electro Fortes, Lda. · NISS/NIF: XXXXXXXXX · Registada em Cabo Verde
                   </p>
                 </div>
               </div>

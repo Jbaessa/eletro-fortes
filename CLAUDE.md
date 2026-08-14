@@ -1,4 +1,4 @@
-# Eletro Fortes — Landing Page
+# Electro Fortes — Landing Page
 
 ## Stack
 - **Frontend:** Next.js 14 (App Router) + TypeScript + Tailwind CSS
